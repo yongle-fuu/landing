@@ -1,0 +1,25 @@
+.container {
+	width: 700px;
+	margin: 0 auto;
+}
+
+@media (max-width: 960px) {
+	/*for a screen <960px, this CSS will be read */
+	.container {
+		width: 700px;
+	}
+}
+
+@media (max-width: 720px) {
+	/*for a screen <960px, this CSS will be read */
+	.container {
+		width: 500px;
+	}
+}
+
+@media (max-width: 540px) {
+	/*for a screen <960px, this CSS will be read */
+	.container {
+		width: 300px;
+	}
+}
